@@ -1,5 +1,7 @@
 Copy those lines to your `~/.oni/config.tsx` and fire One up!
 
+Reference: https://github.com/onivim/oni/wiki/Configuration
+
 ```tsx
 import * as React from "/Applications/Oni.app/Contents/Resources/app/node_modules/react"
 import * as Oni from "/Applications/Oni.app/Contents/Resources/app/node_modules/oni-api"
