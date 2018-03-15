@@ -1,4 +1,4 @@
-Copy those lines to your `~/.oni/config.tsx` and fire One up!
+Copy those lines to your `~/.oni/config.tsx` and fire Oni up!
 
 Reference: https://github.com/onivim/oni/wiki/Configuration
 
